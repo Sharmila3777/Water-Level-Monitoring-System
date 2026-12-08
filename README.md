@@ -43,14 +43,3 @@ the water level percentage on an I2C LCD.
 
 The system continuously monitors the water level and displays the 
 corresponding percentage on the LCD and Serial Monitor.
-
-## Project Images
-
-### Hardware Setup
-Add the hardware setup image here.
-
-### Circuit Diagram
-Add the circuit diagram here.
-
-### Serial Monitor Output
-Add the Serial Monitor screenshot here.
